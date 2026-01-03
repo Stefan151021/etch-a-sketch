@@ -6,9 +6,25 @@
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Document</title>
+    <link rel="stylesheet" href="src/style.css">
 </head>
-<body>
 
+<body>
+<form id="form">
+    <input id="input" type="number" placeholder="Set up your Grid size" min="2" max="64">
+    <button type="submit">Nastavit</button>
+</form>
+
+<input type="color" id="colorInput" onchange="colorInput">
+
+<button id="randomColor">Random color</button>
+
+<button id="resetColorBtn">Reset Colors</button>
+
+
+<div id="containerDiv">
+
+</div>
 
 <script type="module" src="/src/main.ts"></script>
 </body>
