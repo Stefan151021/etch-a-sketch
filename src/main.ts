@@ -88,3 +88,4 @@ colorInput?.addEventListener("change",pickedColor)
 resetColorBTN?.addEventListener("click",resetColorsAndCount)
 
 createGrid()
+console.log(colorValue);
